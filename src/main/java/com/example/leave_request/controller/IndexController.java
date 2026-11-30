@@ -28,7 +28,7 @@ public class IndexController {
     }
 
     /*
-     * 登録画面(GET)
+     * 登録画面_表示(GET)
      * @return "register"
      */
     @RequestMapping(path="/register", method = RequestMethod.GET)
@@ -37,7 +37,7 @@ public class IndexController {
     }
 
     /*
-     * 登録画面(POST)
+     * 登録画面_登録処理(POST)
      * @return "register"
      */
     @RequestMapping(path="/register", method = RequestMethod.POST)
