@@ -1,0 +1,13 @@
+<!doctype html>
+<html xmlns:th="http://www.thymeleaf.org" th:fragment="html(content)">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" th:href="@{/css/style.css}" />
+    <title>休暇申請管理システム</title>
+  </head>
+  <body id="main">
+    <div th:replace="~{fragments/header :: header}"></div>
+    <main th:replace="${content}"></main>
+  </body>
+  <div th:replace="~{fragments/footer :: footer}"></div>
+</html>
