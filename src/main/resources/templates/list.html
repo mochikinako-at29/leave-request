@@ -1,0 +1,37 @@
+<!doctype html>
+<html
+  xmlns:th="http://www.thymeleaf.org"
+  th:replace="~{layout/base::html(content=~{::main})}"
+>
+  <body>
+    <main>
+      <h2 class="page-title">申請一覧</h2>
+      <div class="table-container">
+        <table class="request-table">
+          <thead>
+            <tr>
+              <th>申請ID</th>
+              <th>開始日</th>
+              <th>終了日</th>
+              <th>申請理由</th>
+              <th>申請状態</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr th:each="request: ${requests}">
+              <td th:text="${request.id}"></td>
+              <td
+                th:text="${#dates.format(request.startDate, 'yyyy/MM/dd')}"
+              ></td>
+              <td
+                th:text="${#dates.format(request.endDate, 'yyyy/MM/dd')}"
+              ></td>
+              <td th:text="${request.reason}"></td>
+              <td th:text="${request.leaveStatuses.name}"></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </body>
+</html>

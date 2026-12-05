@@ -5,26 +5,29 @@
 >
   <body>
     <main>
-      <h2>新規登録</h2>
-      <form method="post" action="/leave/register">
-        <div class="dateRange">
-          <div>
-            <p>開始日</p>
-            <input type="date" name="startDate" />
+      <h2 class="page-title">新規登録</h2>
+      <div class="form-container">
+        <form method="post" action="/leave/register">
+          <div class="dateRange">
+            <div>
+              <p>開始日</p>
+              <input type="date" name="startDate" />
+            </div>
+            <div>
+              <p>終了日</p>
+              <input type="date" name="endDate" />
+            </div>
           </div>
           <div>
-            <p>終了日</p>
-            <input type="date" name="endDate" />
+            <p>理由</p>
+            <input type="text" name="reason" />
           </div>
-        </div>
-        <div>
-          <p>理由</p>
-          <input type="text" name="reason" />
-        </div>
-        <div class="btn">
-          <input type="submit" value="登録" />
-        </div>
-      </form>
+          <div class="btn">
+            <input type="submit" value="下書き保存" />
+            <input type="submit" value="登録" />
+          </div>
+        </form>
+      </div>
     </main>
   </body>
 </html>

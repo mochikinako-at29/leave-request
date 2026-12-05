@@ -1,19 +1,56 @@
 @charset "UTF-8";
 
 /* タグ */
+/* 画面全体 */
+body {
+  margin: 0;
+  background-color: #f5f7fa;
+  font-family: "Yu Gothic", "Meiryo", sans-serif;
+}
+
+/* ヘッダー */
+header {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* システム名 */
 h1 {
-  background-color: dodgerblue;
-  width: auto;
-  color: azure;
-  padding: 40px;
+  margin: 0;
+  padding: 25px 40px;
+
+  background: #34495e;
+
+  color: white;
+  font-size: 2rem;
+  font-weight: bold;
 }
 
 form {
-  place-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-container {
+  width: 700px;
+  max-width: 90%;
+
+  margin: 30px auto;
+  padding: 30px;
+
+  background-color: #ffffff;
+
+  border-radius: 8px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+  border-top: 4px solid #3498db;
 }
 
 p {
-  margin-bottom: 0px;
+  margin: 0 0 6px 0;
+  font-weight: bold;
+  color: #555;
 }
 
 #main {
@@ -24,45 +61,182 @@ p {
   display: flex;
   margin: 0;
   padding: 0;
+
   list-style: none;
-  background-color: dodgerblue;
+
+  background-color: #45607d;
 }
 
-/* id */
-/* ナビ */
+/* 各メニュー */
 #nav ul li {
   flex: 1;
-  border-right: 1px solid #fff;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
 }
 
 #nav ul li:last-child {
   border-right: none;
 }
 
+/* リンク */
 #nav ul li a {
   display: block;
   padding: 15px 0;
+
   text-align: center;
-  color: #fff;
   text-decoration: none;
+
+  color: white;
+  font-weight: bold;
+
+  transition: background-color 0.3s;
+}
+
+/* マウスを乗せた時 */
+#nav ul li a:hover {
+  background-color: #567797;
+}
+
+/* 選択中風 */
+#nav ul li a:active {
+  background-color: #0d47a1;
 }
 
 /* クラス */
 /* ボタンクラス */
 .btn {
-  margin: 10px;
-  padding: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn input[type="submit"] {
+  min-width: 140px;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  border-radius: 4px;
+
+  color: white;
+
+  cursor: pointer;
+
+  font-weight: bold;
+}
+
+.btn input:first-child {
+  background-color: #95a5a6;
+}
+
+.btn input:last-child {
+  background-color: #3498db;
+}
+
+.btn input:hover {
+  opacity: 0.9;
 }
 
 /* 日付範囲クラス */
 .dateRange {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  gap: 25px;
+}
+
+input[type="date"],
+input[type="text"] {
+  width: 100%;
+  padding: 10px;
+
+  border: 1px solid #ccc;
+  border-radius: 4px;
+
+  box-sizing: border-box;
+
+  font-size: 14px;
+}
+
+.page-title {
+  color: #333;
+  font-size: 28px;
+  font-weight: bold;
+
+  padding: 10px 15px;
+  margin: 20px 0;
+
+  border: 1px solid #ddd;
+  border-left: 8px solid dodgerblue;
+
+  background-color: #f8f9fa;
+}
+
+footer {
+  background-color: #555;
+  color: #f5f5f5;
+  text-align: center;
+  padding: 12px 0;
+  margin-top: 30px;
+  border-top: 2px solid #808080;
 }
 
 .footer {
-  font-size: small;
-  text-align: right;
-  background-color: darkgrey;
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 1px;
+}
+
+/* テーブル */
+.table-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* テーブル本体 */
+.request-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px solid #ccc;
+  background: white;
+}
+
+/* ヘッダー */
+.request-table th {
+  background-color: dodgerblue;
+  color: white;
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.request-table td {
+  padding: 12px;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.request-table tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+.request-table tbody tr:hover {
+  background-color: #e6f3ff;
+}
+
+/* セル */
+.request-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+}
+
+/* 偶数行をグレーに */
+.request-table tbody tr:nth-child(even) {
+  background-color: #f8f8f8;
+}
+
+/* マウスオーバー */
+.request-table tbody tr:hover {
+  background-color: #e6f3ff;
 }
